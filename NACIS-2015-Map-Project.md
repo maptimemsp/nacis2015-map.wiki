@@ -11,5 +11,6 @@ This is a collaborative project by Maptime MSP to build a map application for pe
 In order to give us a place to start, some initial code, data, and wiki pages were pushed to the project repo.  This is a group project, and EVERYTHING in the repo is open for additions, modifications, improvements!
 
 [[Opportunities for Participation|opportunities-for-participation]]
+
 [[Resources|resources]]
 
