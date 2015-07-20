@@ -2,7 +2,7 @@
 
 This entire project is hosted on Github, the map, the data, all of it.  This allows you to add to or modify all parts of the project using this workflow.  
 
-At a high level, you will:
+### At a high level, you will:
 * fork this project on Github
 * clone your fork of the project to a local computer
 * make your edits
@@ -10,7 +10,12 @@ At a high level, you will:
 * push to your Github fork of the project
 * create a pull request on Github
 
-The project admins will then:
+### The project admins will then:
 * review the pull request
 * merge the commit into the project master branch and resolve any conflicts
 * merge master into the gh-pages branch
+
+## Adding a new point to the map!
+Probably the most simple way to start contributing to the project is to add one of your favorite places to the map.  To do this, you will add some data to a file called places.json.
+
+
