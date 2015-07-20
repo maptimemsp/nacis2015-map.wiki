@@ -12,5 +12,5 @@ At a high level, you will:
 
 The project admins will then:
 * review the pull request
-* merge the commit into the project master branch
+* merge the commit into the project master branch and resolve any conflicts
 * merge master into the gh-pages branch
