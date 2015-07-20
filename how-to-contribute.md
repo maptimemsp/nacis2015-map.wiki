@@ -35,5 +35,14 @@ After you fork the project repository, you will end up on the GitHub page for yo
 * in your shell, clone the repo by typing `git clone` and then the URL that you copied from your page. _Of course your string will have your real GitHub username._    
 `git clone https://github.com/YOUR-USERNAME/nacis2015-map.git`
 
+###3. Set up Git (if you haven't already)
+Set your name and email address in your local Git instal so that they are automatically included in your commits.  Use the same email address that your used to register with GitHub. _Note that your email address will be exposed when contributing to public repos, but there is a [way to avoid that](https://help.github.com/articles/keeping-your-email-address-private/) if it is a big concern._  
+
+In your shell type:
+
+`git config --global user.name "YOUR NAME"`
+
+`git config --global user.email "YOUR EMAIL ADDRESS"`
+
 
 
