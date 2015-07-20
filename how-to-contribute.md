@@ -16,10 +16,24 @@ This entire project is hosted on Github, the map, the data, all of it.  This all
 * merge master into the gh-pages branch
 
 ## Adding a new point to the map!
-Probably the most simple way to start contributing to the project is to add one of your favorite places to the map.  To do this, you will add some data to a file called places.json.
+Probably the most simple way to start contributing to the project is to add one of your favorite places to the map.  To do this, you will add some data to a file called places.json.  _We will learn how to do this using commandline tools (bash on OSX or Git Bash on Windows).  There are GUI Git tools that can help you with this too._
 
-1. Getting your own copy of the code
-In this workflow, you make edits to your own local copy of the project files.  The first step is for you to 'fork' the project on GitHub.  
+###1. Getting your own copy of the project repo
+In this workflow, you make edits to your own local copy of the project files.  The first step is for you to 'fork' the project on GitHub. 
+ 
 * go to [GitHub](https://github.com/) and log in
 * navigate to the [project page](https://github.com/MaptimeMSP/nacis2015-map)
 * in the upper-right corner of the page, click the 'Fork' button to create your own copy of the project repo on GitHub
+
+###2. Clone your repository to a local machine
+After you fork the project repository, you will end up on the GitHub page for your own copy of the repo. Next, you will clone your repo to your local computer so that you can edit the files.  
+
+* copy the text in the box on the bottom right of the page that says 'HTTPS clone URL'
+
+* open up your shell (Terminal on OSX or Git Bash on Windows) and navigate to where you want to put your local repository.  _If you don't have a Sites or projects file in your user directory, you may want to create one._
+
+* in your shell, clone the  
+`git clone _your repo clone string_`
+
+
+
