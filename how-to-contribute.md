@@ -32,8 +32,8 @@ After you fork the project repository, you will end up on the GitHub page for yo
 
 * open up your shell (Terminal on OSX or Git Bash on Windows) and navigate to where you want to put your local repository.  _If you don't have a Sites or projects file in your user directory, you may want to create one._
 
-* in your shell, clone the  
-`git clone _your repo clone string_`
+* in your shell, clone the repo by typing `git clone` and then the URL that you copied from your page. _Of course your string will have your real GitHub username._    
+`git clone https://github.com/YOUR-USERNAME/nacis2015-map.git`
 
 
 
