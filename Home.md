@@ -18,4 +18,6 @@ In order to give us a place to start, some initial code, data, and wiki pages we
 
 [[Opportunities for Participation|opportunities-for-participation]]
 
+[[How to Contribute|how-to-contribute]]
+
 [[Resources|resources]]
