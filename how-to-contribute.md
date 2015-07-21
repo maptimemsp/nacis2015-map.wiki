@@ -19,5 +19,5 @@ This entire project is hosted on Github, the map, the data, all of it.  This all
 Probably the most simple way to start contributing to the project is to add one of your favorite places to the map.  To do this, you will add some data to a file called places.json.  _We will learn how to do this using commandline tools (bash on OSX or Git Bash on Windows).  There are GUI Git tools that can help you with this too._
 
 ###1.  [[Create a Local Repo and Configure Git|create-local-repo-1]]
-###2.  [[Create a Local Repo and Configure Git|add-datapoint-2]]
-###3.  [[Create a Local Repo and Configure Git|commit-your-changes-3]]
+###2.  [[Add a New Place of Interest|add-datapoint-2]]
+###3.  [[Commit Your Changes and Contribute Them Back|commit-your-changes-3]]
