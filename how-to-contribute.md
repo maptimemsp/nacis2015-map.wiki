@@ -75,13 +75,21 @@ Then, verify that you have added it:
 
 `git remote -v` which should return 
 
-`origin	https://github.com/fawcett/nacis2015-map.git (fetch)`
+`origin	https://github.com/YOUR_USERNAME/nacis2015-map.git (fetch)`
 
-`origin	https://github.com/fawcett/nacis2015-map.git (push)`
+`origin	https://github.com/YOUR_USERNAME/nacis2015-map.git (push)`
 
 `upstream	https://github.com/MaptimeMSP/nacis2015-map.git (fetch)`
 
 `upstream	https://github.com/MaptimeMSP/nacis2015-map.git (push)`
 
+###5. Add a new place of interest to the data file
 
+###6. Get the coordinates for your new place
+
+###7. Commit the changes to your local repo
+
+###8. Push the changes back to your forked repo
+
+###9. Create a pull request
 
