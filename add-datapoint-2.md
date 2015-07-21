@@ -74,5 +74,5 @@ Hand crafting JSON files can be kind of tricky.  One misplaced comma or semicolo
 ###8. Save your file
 At this point, you have edited the local copy of js/places.geojson, but these changes have not been incorporated into your local Git repo (or any of the remote project repos).
 
-Next Page: [[Commit your changes|commit-your-changes-3]]
-Previous Page: 
+Next Page: [[Commit Your Changes|commit-your-changes-3]]
+Previous Page: [[Create a Local Repo|create-local-repo-1]]
