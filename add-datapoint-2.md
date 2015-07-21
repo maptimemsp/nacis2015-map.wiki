@@ -71,6 +71,8 @@ Copy the coordinates from the page and paste them into the data feature that you
 ###7. Validate the edited data file
 Hand crafting JSON files can be kind of tricky.  One misplaced comma or semicolon can invalidate the whole file.  Before committing your edited data file, validate the GeoJSON by pasting it in the text box at [GeoJSONLint](http://geojsonlint.com/)
 
+Also, if you have created your local repo in a place on your laptop that is accessible to a local web server, you should be able to test your data and code changes on your local machine.  If you can, this is a good idea!
+
 ###8. Save your file
 At this point, you have edited the local copy of js/places.geojson, but these changes have not been incorporated into your local Git repo (or any of the remote project repos).
 
