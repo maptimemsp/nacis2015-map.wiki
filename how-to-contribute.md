@@ -35,14 +35,53 @@ After you fork the project repository, you will end up on the GitHub page for yo
 * in your shell, clone the repo by typing `git clone` and then the URL that you copied from your page. _Of course your string will have your real GitHub username._    
 `git clone https://github.com/YOUR-USERNAME/nacis2015-map.git`
 
-###3. Set up Git (if you haven't already)
-Set your name and email address in your local Git instal so that they are automatically included in your commits.  Use the same email address that your used to register with GitHub. _Note that your email address will be exposed when contributing to public repos, but there is a [way to avoid that](https://help.github.com/articles/keeping-your-email-address-private/) if it is a big concern._  
+* If you haven't [[configured your Git client software|configure-your-git]], now is a good time to do that too.
 
-In your shell type:
+###3. Take a look at your local your local repo
 
-`git config --global user.name "YOUR NAME"`
+Using either the GUI file explorer on your computer or the commandline, take a look at your new local repo.  In your shell, type:
 
-`git config --global user.email "YOUR EMAIL ADDRESS"`
+`ls` to list files and directories, and you should see a new directory called nacis2015-map
+`cd nacis2015-map` to change to the project directory
+`ls` or `ls -l`to list the files in that directory
+
+Use the Git commandline tools to learn more about the repo:
+`git status` should return
+
+`On branch master`
+
+`Your branch is up-to-date with 'origin/master'.`
+
+`nothing to commit, working directory clean`
+
+Since you just cloned the 'origin' repo, your GitHub fork of the project repo, your local copy should be up-to-date with 'origin'.
+
+`git remote -v` will return something like
+
+`origin	https://github.com/YOUR_USERNAME/nacis2015-map.git (fetch)`
+
+`origin	https://github.com/YOUR_USERNAME/nacis2015-map.git (push)`
+
+###4. Configure your local repo to add the upstream repo
+On a project like this, where there are a lot of people participating, as soon as someone's changes make their way into the official project repo, your fork on Github and your local repo will be stale or 'behind' the 'upstream' repo.  To detect and give us a way to deal with this, we configure an 'upstream' repo.  
+
+We just saw with `git remote -v` that we have one remote repo configured, now we will add the official project repo as the upstream repo using the `git remote`.  Go back to [official project repo](https://github.com/MaptimeMSP/nacis2015-map) can copy the HTTPS Clone URL again.
+
+To add the upstream repo, type:
+
+`git remote add upstream https://github.com/MaptimeMSP/nacis2015-map.git`
+
+Then, verify that you have added it:
+
+`git remote -v` which should return 
+
+`origin	https://github.com/fawcett/nacis2015-map.git (fetch)`
+
+`origin	https://github.com/fawcett/nacis2015-map.git (push)`
+
+`upstream	https://github.com/MaptimeMSP/nacis2015-map.git (fetch)`
+
+`upstream	https://github.com/MaptimeMSP/nacis2015-map.git (push)`
 
 
 
