@@ -77,3 +77,4 @@ Now that your commits are in your GitHub fork, on that page, click the link on t
 
 You will see a nice interface for looking at the 'diff' or changes between the current files in the official repo and the changes that you have committed.  If everything looks good, hit the green, 'Create Pull Request' button. 
 
+Previous Page: [[Add a Datapoint|add-datapoint-2]]
