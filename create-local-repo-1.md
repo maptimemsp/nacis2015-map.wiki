@@ -6,6 +6,9 @@ In this workflow, you make edits to your own local copy of the project files.  T
 * navigate to the [project page](https://github.com/MaptimeMSP/nacis2015-map)
 * in the upper-right corner of the page, click the 'Fork' button to create your own copy of the project repo on GitHub
 
+![forkscreenshot](https://cloud.githubusercontent.com/assets/5023024/8818279/01230812-3005-11e5-9323-3a8b006d6168.png)
+
+
 ###2. Clone your repository to a local machine
 After you fork the project repository, you will end up on the GitHub page for your own copy of the repo. Next, you will clone your repo to your local computer so that you can edit the files.  
 
