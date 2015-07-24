@@ -1,6 +1,8 @@
 ## NACIS 2015 Map Project
 
-This is a collaborative project by Maptime MSP to build a map application for people coming to town for the [2015 NACIS Annual Meeting](http://nacis.org/annual-meeting/current-meeting).  We will share our collective knowledge of the best places to eat, drink, and visit in Minneapolis, while at the same time, getting real experience with distributed version control (Git/Github), geoJSON, and Web mapping.
+This is a collaborative project by Maptime MSP to build a map application for people coming to town for the [2015 NACIS Annual Meeting](http://nacis.org/annual-meeting/current-meeting).  We will share our collective knowledge of the best places to eat, drink, and visit in Minneapolis, while at the same time, getting real experience with distributed version control (Git/Github), geoJSON, and Web mapping.  
+
+We introduced the project at our [July Meeting](http://www.meetup.com/MaptimeMSP/events/223741761/), learned some Git, and ran through a good workflow for contributing to the project.  David's presentation from that meeting is [here](http://fawcett.github.io/presentations/maptime-nacismap/).
 
 ##Project Objectives
 - create a map to share our local knowledge with the NACIS 2015 attendees
