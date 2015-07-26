@@ -53,7 +53,7 @@ nothing to commit, working directory clean
 
 ###11. Push changes back to your Github fork repo
 The next step in contributing your changes back to the official project repo is pushing your commits back to the fork of the official project repo that you created on Github.  We do this by typing:
-`git push origin/master'
+`git push origin/master`
 
 Which should return something like:
 ```bash
