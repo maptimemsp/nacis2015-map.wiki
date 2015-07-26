@@ -36,6 +36,10 @@ Changes to be committed:
 
 `git commit -m "Added my favorite local spot"`
 
+* You can also add in a subject and additional message when running a commit. To do so use the following:  
+
+`git commit -m "Added my favorite local spots" -m "Added 4 restaurants: Fogo de Chao, Butcher and the Boar, 112 Eatery, and Cossetta's."`
+
 Returns 
 ```
 [master fe34ccd] Added my favorite local spot
