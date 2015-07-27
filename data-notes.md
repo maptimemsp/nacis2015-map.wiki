@@ -39,6 +39,8 @@ This is the current list of values that you can use in the poi_type property of 
 * beer
 * hotel
 * airport
+* ice-cream
+* museum
 
 ###Guidelines for Data Sources
 The initial [license](https://github.com/MaptimeMSP/nacis2015-map/blob/master/LICENSE) for this project is [CC0](https://creativecommons.org/publicdomain/zero/1.0/), which makes the code and data essentially Public Domain.  We can change that, but the initial thought is that this gives any user the most flexibility to do whatever they want with it.  
