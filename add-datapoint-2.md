@@ -1,5 +1,5 @@
 ###5. Make sure your local repo is up to date
-Before you start making changes to files in your local repo, it is a good idea to make sure that it is in synch with the 'upstream' or official repo.  This will reduce the number of conflicts that may pop up when your changes are merged back into the upstream repo. _Note that you don't re-synch through your GitHub fork, but instead, you go directly to the upstream repo.
+Before you start making changes to files in your local repo, it is a good idea to make sure that it is in synch with the 'upstream' or official repo.  This will reduce the number of conflicts that may pop up when your changes are merged back into the upstream repo. _Note that you don't re-synch through your GitHub fork, but instead, you go directly to the upstream repo._
 
 * In your shell, navigate to your local repo  
 * Verify that you are on the master branch using `git branch`.  The current branch will have an asterisk next to its name.
